@@ -34,8 +34,22 @@ My 100 Days of Coding Challenge — DSA, problem solving, projects, and daily le
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0063-unique-paths-ii) |
+| [0200-number-of-islands](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0200-number-of-islands) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0063-unique-paths-ii) |
+| [0200-number-of-islands](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0200-number-of-islands) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
