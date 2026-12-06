@@ -14,6 +14,7 @@ My 100 Days of Coding Challenge — DSA, problem solving, projects, and daily le
 | [0022-generate-parentheses](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0022-generate-parentheses) |
 | [0010-regular-expression-matching](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0010-regular-expression-matching) |
 | [0063-unique-paths-ii](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0070-climbing-stairs) |
 ## Backtracking
 |  |
 | ------- |
@@ -30,6 +31,7 @@ My 100 Days of Coding Challenge — DSA, problem solving, projects, and daily le
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0007-reverse-integer) |
+| [0070-climbing-stairs](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0070-climbing-stairs) |
 ## Array
 |  |
 | ------- |
@@ -64,4 +66,8 @@ My 100 Days of Coding Challenge — DSA, problem solving, projects, and daily le
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0004-median-of-two-sorted-arrays) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Avishekchaudhary01/100-Days-of-Coding/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
